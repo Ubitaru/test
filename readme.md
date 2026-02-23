@@ -1,3 +1,3 @@
 # Hello, World!
 
-I study in Ntology
+I study in Netology
